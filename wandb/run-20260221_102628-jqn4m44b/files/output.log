@@ -1,0 +1,31 @@
+Loading dataset from Hugging Face...
+Loading ResNet-18 model...
+Starting training...
+Epoch [1/2] Train Loss: 2.7880 Acc: 0.00% | Val Loss: 2.5086 Acc: 16.67%
+Best model saved!
+Epoch [2/2] Train Loss: 1.4254 Acc: 66.67% | Val Loss: 2.5792 Acc: 33.33%
+Best model saved!
+
+Loading best model for test evaluation...
+
+Final Test Accuracy: 8.33%
+
+Class-wise Accuracy:
+airplane: 0.00%
+automobile: 0.00%
+bird: 100.00%
+cat: 0.00%
+deer: 0.00%
+dog: 0.00%
+frog: 0.00%
+horse: 0.00%
+ship: 0.00%
+truck: 0.00%
+
+Pushing the best model to Hugging Face Hub...
+Failed to push model to Hugging Face: (Request ID: Root=1-69998890-4ab5b5e859338ddc64932608;90a079ca-7ae8-4d86-ad49-245de9fea2c8)
+
+403 Forbidden: You don't have the rights to create a model under the namespace "YourHuggingFaceUsername".
+Cannot access content at: https://huggingface.co/api/repos/create.
+Make sure your token has the correct permissions.
+Make sure you update HF_REPO_ID in the code to your username, and are logged in via 'huggingface-cli login'.

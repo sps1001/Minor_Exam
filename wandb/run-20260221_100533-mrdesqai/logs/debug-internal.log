@@ -1,0 +1,6 @@
+{"time":"2026-02-21T10:05:34.46749505Z","level":"INFO","msg":"stream: starting","core version":"0.25.0"}
+{"time":"2026-02-21T10:05:35.735372842Z","level":"INFO","msg":"stream: created new stream","id":"mrdesqai"}
+{"time":"2026-02-21T10:05:35.735882134Z","level":"INFO","msg":"handler: started","stream_id":"mrdesqai"}
+{"time":"2026-02-21T10:05:35.737251926Z","level":"INFO","msg":"stream: started","id":"mrdesqai"}
+{"time":"2026-02-21T10:05:35.737528842Z","level":"INFO","msg":"writer: started","stream_id":"mrdesqai"}
+{"time":"2026-02-21T10:05:35.737565092Z","level":"INFO","msg":"sender: started","stream_id":"mrdesqai"}

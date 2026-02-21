@@ -1,0 +1,89 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            h167rfn4pvy8medu6nam9kj7baegedo2:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 10
+                cpu_count_logical: 10
+                disk:
+                    /:
+                        total: "485473984512"
+                        used: "23697793024"
+                email: ikamboj.919@gmail.com
+                executable: /usr/local/bin/python3
+                host: 951bf84d24dc
+                memory:
+                    total: "8217382912"
+                os: Linux-6.12.65-linuxkit-aarch64-with-glibc2.41
+                program: /app/train.py
+                python: CPython 3.10.19
+                root: /app
+                startedAt: "2026-02-21T10:26:28.598675Z"
+                writerId: h167rfn4pvy8medu6nam9kj7baegedo2
+        m: []
+        python_version: 3.10.19
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 49
+                - 51
+                - 53
+            "2":
+                - 1
+                - 5
+                - 41
+                - 49
+                - 51
+                - 53
+            "3":
+                - 2
+                - 16
+            "4": 3.10.19
+            "5": 0.25.0
+            "12": 0.25.0
+            "13": linux-aarch64
+        visualize:
+            conf_mat_native:
+                panel_config:
+                    fieldSettings:
+                        Actual: Actual
+                        Predicted: Predicted
+                        nPredictions: nPredictions
+                    panelDefId: wandb/confusion_matrix/v1
+                    stringSettings:
+                        title: Confusion Matrix Curve
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: conf_mat_native_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+architecture:
+    value: ResNet18
+batch_size:
+    value: 16
+dataset:
+    value: Chiranjeev007/CIFAR-10_Subset
+epochs:
+    value: 2
+learning_rate:
+    value: 0.001
