@@ -1,0 +1,6 @@
+venv/
+.git/
+__MACOSX/
+*.zip
+*.pth
+data/
